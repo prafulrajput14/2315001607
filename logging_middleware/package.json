@@ -1,0 +1,15 @@
+{
+  "name": "logging_middleware",
+  "version": "1.0.0",
+  "main": "logger.js",
+  "scripts": {
+    "test": "echo \"No test added\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
